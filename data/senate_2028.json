@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:51:26Z",
+ "updated": "2026-12-01T19:07:34Z",
  "seats": {
   "CO": {
    "incumbent": "Michael F. Bennet",
@@ -196,24 +196,23 @@
   "OH": {
    "incumbent": "Sherrod Brown",
    "party": "D",
-   "term_end": "2026-11-03",
+   "term_end": "2026-12-15",
    "special_2026": true,
    "note": "won the 2026 special election"
   },
   "FL": {
    "incumbent": "Ashley Moody",
    "party": "R",
-   "term_end": "2026-11-03",
-   "special_2026": true,
-   "note": "won the 2026 special election"
+   "term_end": "2029-01-03",
+   "special_2026": false
   }
  },
  "markets": {},
  "control": {
   "market": "which-party-will-win-the-senate-in-2028",
   "D": 0.88,
-  "R": 0.125,
-  "volume": 7174,
+  "R": 0.115,
+  "volume": 7792,
   "history": [
    [
     1793404850,
@@ -332,7 +331,7 @@
     0.885
    ],
    [
-    1796083216,
+    1796151915,
     0.88
    ]
   ]
