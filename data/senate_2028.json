@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:04:44Z",
+ "updated": "2026-12-03T18:06:08Z",
  "seats": {
   "CO": {
    "incumbent": "Michael F. Bennet",
@@ -210,7 +210,7 @@
  "markets": {},
  "control": {
   "market": "which-party-will-win-the-senate-in-2028",
-  "D": 0.88,
+  "D": 0.885,
   "R": 0.115,
   "volume": 7792,
   "history": [
@@ -335,8 +335,12 @@
     0.88
    ],
    [
-    1796227334,
+    1796169615,
     0.88
+   ],
+   [
+    1796320869,
+    0.885
    ]
   ]
  }
