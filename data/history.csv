@@ -185939,3 +185939,135 @@ updated_utc,chamber,race,democratic_price
 2026-11-12T02:06:45Z,republican-vp-nominee-2028,Tulsi Gabbard,0.0145
 2026-11-12T02:06:45Z,which-party-wins-2028-us-presidential-election,Democratic,0.675
 2026-11-12T02:06:45Z,which-party-wins-2028-us-presidential-election,Republican,0.325
+2026-12-03T19:21:36Z,house,LA-05,0.032
+2026-12-03T19:21:36Z,house,LA-06,0.051
+2026-12-03T19:21:36Z,house,MN-01,0.993
+2026-12-03T19:21:36Z,control,senate,0
+2026-12-03T19:21:36Z,control,house,0
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Jon Ossoff,0.1715
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Alexandria Ocasio-Cortez,0.1055
+2026-12-03T19:21:36Z,presidential-election-winner-2028,JD Vance,0.1005
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Marco Rubio,0.0965
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Gavin Newsom,0.0735
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Ron DeSantis,0.0555
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Pete Buttigieg,0.0355
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Kamala Harris,0.0305
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Josh Shapiro,0.029
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Raphael Warnock,0.0195
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Andy Beshear,0.0165
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Dwayne 'The Rock' Johnson,0.016
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Tucker Carlson,0.0155
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Mark Kelly,0.0135
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Ro Khanna,0.0115
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Thomas Massie,0.0115
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Donald Trump,0.0105
+2026-12-03T19:21:36Z,presidential-election-winner-2028,JB Pritzker,0.0095
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Wes Moore,0.0095
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Abdul El-Sayed,0.0085
+2026-12-03T19:21:36Z,presidential-election-winner-2028,James Talarico,0.008
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Rahm Emanuel,0.0075
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Ted Cruz,0.0075
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Glenn Youngkin,0.0065
+2026-12-03T19:21:36Z,presidential-election-winner-2028,Ivanka Trump,0.0055
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Jon Ossoff,0.2255
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Alexandria Ocasio-Cortez,0.1705
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Gavin Newsom,0.1065
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Pete Buttigieg,0.0585
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Josh Shapiro,0.0585
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Kamala Harris,0.0445
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Raphael Warnock,0.0315
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Andy Beshear,0.0315
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Wes Moore,0.0215
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Mark Kelly,0.0205
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Abdul El-Sayed,0.0195
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,J.B. Pritzker,0.0165
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Ro Khanna,0.0145
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Rahm Emanuel,0.0105
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,James Talarico,0.0105
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Chris Van Hollen,0.0085
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Cory Booker,0.0075
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Chelsea Clinton,0.0065
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Gretchen Whitmer,0.0065
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Dwayne 'The Rock' Johnson,0.0055
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Ruben Gallego,0.0045
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Michelle Obama,0.0035
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Mark Cuban,0.0035
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Elissa Slotkin,0.0035
+2026-12-03T19:21:36Z,democratic-presidential-nominee-2028,Bernie Sanders,0.0025
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,J.D. Vance,0.318
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Marco Rubio,0.2095
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Ron DeSantis,0.1625
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Tucker Carlson,0.0375
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,John McEntee,0.0365
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Ted Cruz,0.0285
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Thomas Massie,0.0215
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Brian Kemp,0.018
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Glenn Youngkin,0.016
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Ivanka Trump,0.0155
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Josh Hawley,0.0095
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Donald Trump Jr.,0.0095
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Nikki Haley,0.0055
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Sarah Huckabee Sanders,0.0045
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Rand Paul,0.0045
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Byron Donalds,0.0035
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Robert F. Kennedy Jr.,0.0035
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Donald Trump,0.0035
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Joe Kent,0.0035
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Marjorie Taylor Greene,0.0035
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Tom Cotton,0.0035
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Elon Musk,0.0025
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Katie Britt,0.0025
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Elise Stefanik,0.0025
+2026-12-03T19:21:36Z,republican-presidential-nominee-2028,Tulsi Gabbard,0.0025
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Alexandria Ocasio-Cortez,0.095
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Gretchen Whitmer,0.0585
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Jon Ossoff,0.051
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Mark Kelly,0.0445
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Pete Buttigieg,0.04
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Elissa Slotkin,0.0395
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Wes Moore,0.0395
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Zohran Mamdani,0.0385
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Josh Shapiro,0.0375
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Andy Beshear,0.0355
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Rob Sand,0.034
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Raphael Warnock,0.027
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,James Talarico,0.0215
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Gavin Newsom,0.0165
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Roy Cooper,0.0135
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Adam Hamilton,0.0125
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Kamala Harris,0.0115
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Rahm Emanuel,0.0105
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Ro Khanna,0.0095
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Ruben Gallego,0.009
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,J.B. Pritzker,0.0075
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Katie Hobbs,0.0055
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Phil Weiser,0.0055
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,Josh Stein,0.0055
+2026-12-03T19:21:36Z,democratic-vp-nominee-2028,David Crowley,0.0055
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Marco Rubio,0.2
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Katie Britt,0.039
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,J.D. Vance,0.0325
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Erika Kirk,0.03
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Donald Trump Jr.,0.0295
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Sarah Huckabee Sanders,0.0275
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Joe Kent,0.0235
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Thomas Massie,0.0205
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Rand Paul,0.0205
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Ron DeSantis,0.019
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Byron Donalds,0.0185
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Brian Kemp,0.017
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Glenn Youngkin,0.0165
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Nikki Haley,0.015
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Tucker Carlson,0.014
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Ted Cruz,0.013
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Josh Hawley,0.0125
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Vivek Ramaswamy,0.012
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Tulsi Gabbard,0.0115
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Donald Trump,0.0115
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Pete Hegseth,0.0115
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Mike Pence,0.0115
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Eric Trump,0.009
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Ivanka Trump,0.0085
+2026-12-03T19:21:36Z,republican-vp-nominee-2028,Elise Stefanik,0.0085
+2026-12-03T19:21:36Z,which-party-wins-2028-us-presidential-election,Democratic,0.655
+2026-12-03T19:21:36Z,which-party-wins-2028-us-presidential-election,Republican,0.335
