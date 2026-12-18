@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:11:31Z",
+ "updated": "2026-12-18T09:27:15Z",
  "seats": {
   "CO": {
    "incumbent": "Michael F. Bennet",
@@ -232,7 +232,7 @@
   "AL": {
    "market": "2028-alabama-senate-election-winner",
    "title": "2028 Alabama Senate Election Winner",
-   "volume": 330,
+   "volume": 370,
    "cands": [
     {
      "name": "Republican",
@@ -247,7 +247,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.175
+     "price": 0.155
     }
    ]
   },
@@ -291,19 +291,19 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.315
+     "price": 0.31
     }
    ]
   },
   "CA": {
    "market": "2028-california-senate-election-winner",
    "title": "2028 California Senate Election Winner",
-   "volume": 814,
+   "volume": 837,
    "cands": [
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.88
+     "price": 0.895
     },
     {
      "name": "Other",
@@ -313,7 +313,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.095
+     "price": 0.1
     }
    ]
   },
@@ -325,7 +325,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.85
+     "price": 0.835
     },
     {
      "name": "Other",
@@ -379,7 +379,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.335
+     "price": 0.345
     }
    ]
   },
@@ -435,7 +435,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.605
+     "price": 0.615
     },
     {
      "name": "Other",
@@ -452,12 +452,12 @@
   "ID": {
    "market": "2028-idaho-senate-election-winner",
    "title": "2028 Idaho Senate Election Winner",
-   "volume": 2028,
+   "volume": 2227,
    "cands": [
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.835
+     "price": 0.84
     },
     {
      "name": "Other",
@@ -467,7 +467,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.155
+     "price": 0.165
     }
    ]
   },
@@ -496,7 +496,7 @@
   "IN": {
    "market": "2028-indiana-senate-election-winner",
    "title": "2028 Indiana Senate Election Winner",
-   "volume": 741,
+   "volume": 748,
    "cands": [
     {
      "name": "Republican",
@@ -511,7 +511,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.315
+     "price": 0.31
     }
    ]
   },
@@ -523,7 +523,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.645
+     "price": 0.65
     },
     {
      "name": "Other",
@@ -555,7 +555,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.255
+     "price": 0.25
     }
    ]
   },
@@ -577,7 +577,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.275
+     "price": 0.28
     }
    ]
   },
@@ -643,7 +643,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.335
+     "price": 0.345
     }
    ]
   },
@@ -672,12 +672,12 @@
   "NH": {
    "market": "2028-new-hampshire-senate-election-winner",
    "title": "2028 New Hampshire Senate Election Winner",
-   "volume": 3112,
+   "volume": 3113,
    "cands": [
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.695
+     "price": 0.785
     },
     {
      "name": "Other",
@@ -687,7 +687,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.22
+     "price": 0.215
     }
    ]
   },
@@ -724,29 +724,29 @@
      "price": 0.5
     },
     {
+     "name": "Nicole Malliotakis",
+     "party": "",
+     "price": 0.416
+    },
+    {
      "name": "Daniel Penny",
      "party": "",
-     "price": 0.475
+     "price": 0.405
     },
     {
      "name": "Nick Langworthy",
      "party": "",
-     "price": 0.44
-    },
-    {
-     "name": "Nick LaLota",
-     "party": "",
-     "price": 0.395
-    },
-    {
-     "name": "Claudia Tenney",
-     "party": "",
-     "price": 0.305
+     "price": 0.4
     },
     {
      "name": "Mike Lawler",
      "party": "",
-     "price": 0.285
+     "price": 0.39
+    },
+    {
+     "name": "Nick LaLota",
+     "party": "",
+     "price": 0.38
     }
    ]
   },
@@ -761,19 +761,19 @@
      "price": 0.5
     },
     {
-     "name": "Troy Balderson",
+     "name": "Frank LaRose",
      "party": "",
-     "price": 0.195
+     "price": 0.145
     },
     {
      "name": "David Taylor",
      "party": "",
-     "price": 0.165
+     "price": 0.135
     },
     {
-     "name": "Frank LaRose",
+     "name": "Troy Balderson",
      "party": "",
-     "price": 0.145
+     "price": 0.135
     },
     {
      "name": "Mike Turner",
@@ -781,9 +781,9 @@
      "price": 0.125
     },
     {
-     "name": "Jon Husted",
+     "name": "JD Vance",
      "party": "",
-     "price": 0.11
+     "price": 0.095
     }
    ]
   },
@@ -893,7 +893,7 @@
   "SD": {
    "market": "2028-south-dakota-senate-republican-primary-winner",
    "title": "2028 South Dakota Senate Republican Primary Winner",
-   "volume": 200,
+   "volume": 274,
    "cands": [
     {
      "name": "John Thune",
@@ -906,19 +906,19 @@
      "price": 0.5
     },
     {
-     "name": "Spencer Pratt",
-     "party": "",
-     "price": 0.28
-    },
-    {
      "name": "Marty Jackley",
      "party": "",
-     "price": 0.26
+     "price": 0.38
+    },
+    {
+     "name": "Spencer Pratt",
+     "party": "",
+     "price": 0.36
     },
     {
      "name": "Kristi Noem",
      "party": "",
-     "price": 0.195
+     "price": 0.18
     }
    ]
   },
@@ -996,7 +996,7 @@
   "WI": {
    "market": "2028-wisconsin-senate-democratic-primary-winner",
    "title": "2028 Wisconsin Senate Democratic Primary Winner",
-   "volume": 1505,
+   "volume": 1606,
    "cands": [
     {
      "name": "Other",
@@ -1009,24 +1009,24 @@
      "price": 0.475
     },
     {
-     "name": "Gwen Moore",
-     "party": "",
-     "price": 0.15
-    },
-    {
      "name": "Mark Pocan",
      "party": "",
-     "price": 0.128
+     "price": 0.1605
     },
     {
      "name": "Rebecca Cooke",
      "party": "",
-     "price": 0.08
+     "price": 0.15
     },
     {
-     "name": "Francesca Hong",
+     "name": "Gwen Moore",
      "party": "",
-     "price": 0.075
+     "price": 0.125
+    },
+    {
+     "name": "Mitchell Berman",
+     "party": "",
+     "price": 0.119
     }
    ]
   }
