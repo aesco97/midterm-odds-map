@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:45:48Z",
+ "updated": "2026-12-18T02:11:31Z",
  "seats": {
   "CO": {
    "incumbent": "Michael F. Bennet",
@@ -232,7 +232,7 @@
   "AL": {
    "market": "2028-alabama-senate-election-winner",
    "title": "2028 Alabama Senate Election Winner",
-   "volume": 329,
+   "volume": 330,
    "cands": [
     {
      "name": "Republican",
@@ -254,7 +254,7 @@
   "AR": {
    "market": "2028-arkansas-senate-election-winner",
    "title": "2028 Arkansas Senate Election Winner",
-   "volume": 1432,
+   "volume": 1433,
    "cands": [
     {
      "name": "Republican",
@@ -452,12 +452,12 @@
   "ID": {
    "market": "2028-idaho-senate-election-winner",
    "title": "2028 Idaho Senate Election Winner",
-   "volume": 1929,
+   "volume": 2028,
    "cands": [
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.83
+     "price": 0.835
     },
     {
      "name": "Other",
@@ -518,7 +518,7 @@
   "KS": {
    "market": "2028-kansas-senate-election-winner",
    "title": "2028 Kansas Senate Election Winner",
-   "volume": 2738,
+   "volume": 2758,
    "cands": [
     {
      "name": "Republican",
@@ -533,7 +533,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.34
+     "price": 0.335
     }
    ]
   },
@@ -555,7 +555,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.235
+     "price": 0.255
     }
    ]
   },
@@ -599,7 +599,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.13
+     "price": 0.125
     }
    ]
   },
@@ -677,7 +677,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.785
+     "price": 0.695
     },
     {
      "name": "Other",
@@ -687,7 +687,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.215
+     "price": 0.22
     }
    ]
   },
@@ -716,7 +716,7 @@
   "NY": {
    "market": "2028-new-york-senate-republican-primary-winner",
    "title": "2028 New York Senate Republican Primary Winner",
-   "volume": 80,
+   "volume": 180,
    "cands": [
     {
      "name": "Other",
@@ -724,29 +724,29 @@
      "price": 0.5
     },
     {
+     "name": "Daniel Penny",
+     "party": "",
+     "price": 0.475
+    },
+    {
      "name": "Nick Langworthy",
      "party": "",
-     "price": 0.395
+     "price": 0.44
     },
     {
      "name": "Nick LaLota",
      "party": "",
-     "price": 0.365
-    },
-    {
-     "name": "Daniel Penny",
-     "party": "",
-     "price": 0.35
+     "price": 0.395
     },
     {
      "name": "Claudia Tenney",
      "party": "",
-     "price": 0.345
+     "price": 0.305
     },
     {
      "name": "Mike Lawler",
      "party": "",
-     "price": 0.32
+     "price": 0.285
     }
    ]
   },
@@ -761,14 +761,14 @@
      "price": 0.5
     },
     {
-     "name": "David Taylor",
+     "name": "Troy Balderson",
      "party": "",
-     "price": 0.19
+     "price": 0.195
     },
     {
-     "name": "Jon Husted",
+     "name": "David Taylor",
      "party": "",
-     "price": 0.175
+     "price": 0.165
     },
     {
      "name": "Frank LaRose",
@@ -781,9 +781,9 @@
      "price": 0.125
     },
     {
-     "name": "Michael Rulli",
+     "name": "Jon Husted",
      "party": "",
-     "price": 0.1
+     "price": 0.11
     }
    ]
   },
@@ -864,7 +864,7 @@
     {
      "name": "Conor Lamb",
      "party": "",
-     "price": 0.0285
+     "price": 0.028
     }
    ]
   },
@@ -906,19 +906,19 @@
      "price": 0.5
     },
     {
-     "name": "Marty Jackley",
-     "party": "",
-     "price": 0.24
-    },
-    {
      "name": "Spencer Pratt",
      "party": "",
-     "price": 0.235
+     "price": 0.28
+    },
+    {
+     "name": "Marty Jackley",
+     "party": "",
+     "price": 0.26
     },
     {
      "name": "Kristi Noem",
      "party": "",
-     "price": 0.21
+     "price": 0.195
     }
    ]
   },
@@ -1014,19 +1014,19 @@
      "price": 0.15
     },
     {
+     "name": "Mark Pocan",
+     "party": "",
+     "price": 0.128
+    },
+    {
+     "name": "Rebecca Cooke",
+     "party": "",
+     "price": 0.08
+    },
+    {
      "name": "Francesca Hong",
      "party": "",
-     "price": 0.125
-    },
-    {
-     "name": "Mandela Barnes",
-     "party": "",
-     "price": 0.125
-    },
-    {
-     "name": "Mitchell Berman",
-     "party": "",
-     "price": 0.11
+     "price": 0.075
     }
    ]
   }
