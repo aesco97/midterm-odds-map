@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:08:06Z",
+ "updated": "2026-12-19T13:09:42Z",
  "seats": {
   "CO": {
    "incumbent": "Michael F. Bennet",
@@ -232,7 +232,7 @@
   "AL": {
    "market": "2028-alabama-senate-election-winner",
    "title": "2028 Alabama Senate Election Winner",
-   "volume": 594,
+   "volume": 732,
    "cands": [
     {
      "name": "Republican",
@@ -247,7 +247,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.14
+     "price": 0.165
     }
    ]
   },
@@ -286,27 +286,27 @@
     {
      "name": "Kari Lake",
      "party": "",
-     "price": 0.4
+     "price": 0.43
     },
     {
      "name": "Paul Gosar",
      "party": "",
-     "price": 0.4
+     "price": 0.41
     },
     {
-     "name": "Doug Ducey",
+     "name": "Abe Hamadeh",
      "party": "",
-     "price": 0.385
+     "price": 0.39
     },
     {
-     "name": "Andy Biggs",
+     "name": "Mark Lamb",
      "party": "",
-     "price": 0.34
+     "price": 0.365
     },
     {
-     "name": "Blake Masters",
+     "name": "Juan Ciscomani",
      "party": "",
-     "price": 0.285
+     "price": 0.35
     }
    ]
   },
@@ -328,7 +328,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.1
+     "price": 0.095
     }
    ]
   },
@@ -340,7 +340,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.815
+     "price": 0.825
     },
     {
      "name": "Other",
@@ -350,14 +350,14 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.14
+     "price": 0.145
     }
    ]
   },
   "CT": {
    "market": "2028-connecticut-senate-election-winner",
    "title": "2028 Connecticut Senate Election Winner",
-   "volume": 926,
+   "volume": 1093,
    "cands": [
     {
      "name": "Democrat",
@@ -384,7 +384,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.645
+     "price": 0.635
     },
     {
      "name": "Other",
@@ -409,29 +409,29 @@
      "price": 0.5
     },
     {
-     "name": "Andrew Clyde",
+     "name": "Brian Kemp",
      "party": "",
-     "price": 0.38
+     "price": 0.245
+    },
+    {
+     "name": "Rich McCormick",
+     "party": "",
+     "price": 0.23
     },
     {
      "name": "Chris Carr",
      "party": "",
-     "price": 0.275
+     "price": 0.23
     },
     {
-     "name": "Houston Gaines",
+     "name": "Clay Fuller",
      "party": "",
-     "price": 0.255
+     "price": 0.21
     },
     {
-     "name": "John Cowan",
+     "name": "Andrew Clyde",
      "party": "",
-     "price": 0.255
-    },
-    {
-     "name": "Brian Kemp",
-     "party": "",
-     "price": 0.235
+     "price": 0.18
     }
    ]
   },
@@ -553,7 +553,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.715
+     "price": 0.705
     },
     {
      "name": "Other",
@@ -563,19 +563,19 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.285
+     "price": 0.28
     }
    ]
   },
   "KY": {
    "market": "2028-kentucky-senate-election-winner",
    "title": "2028 Kentucky Senate Election Winner",
-   "volume": 1531,
+   "volume": 1686,
    "cands": [
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.705
+     "price": 0.73
     },
     {
      "name": "Other",
@@ -641,7 +641,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.765
+     "price": 0.77
     },
     {
      "name": "Other",
@@ -695,7 +695,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.11
+     "price": 0.115
     }
    ]
   },
@@ -707,7 +707,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.76
+     "price": 0.77
     },
     {
      "name": "Other",
@@ -729,7 +729,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.67
+     "price": 0.675
     },
     {
      "name": "Other",
@@ -746,7 +746,7 @@
   "NY": {
    "market": "2028-new-york-senate-republican-primary-winner",
    "title": "2028 New York Senate Republican Primary Winner",
-   "volume": 485,
+   "volume": 510,
    "cands": [
     {
      "name": "Other",
@@ -754,29 +754,29 @@
      "price": 0.5
     },
     {
-     "name": "Nicole Malliotakis",
-     "party": "",
-     "price": 0.4375
-    },
-    {
-     "name": "Elise Stefanik",
-     "party": "",
-     "price": 0.355
-    },
-    {
      "name": "Mike Lawler",
      "party": "",
-     "price": 0.325
+     "price": 0.275
     },
     {
-     "name": "Andrew Garbarino",
+     "name": "Nick LaLota",
      "party": "",
-     "price": 0.3095
+     "price": 0.245
+    },
+    {
+     "name": "Nicole Malliotakis",
+     "party": "",
+     "price": 0.236
     },
     {
      "name": "Nick Langworthy",
      "party": "",
-     "price": 0.265
+     "price": 0.195
+    },
+    {
+     "name": "Andrew Garbarino",
+     "party": "",
+     "price": 0.189
     }
    ]
   },
@@ -832,7 +832,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.875
+     "price": 0.88
     },
     {
      "name": "Other",
@@ -849,12 +849,12 @@
   "PA": {
    "market": "2028-pennsylvania-senate-election-winner",
    "title": "2028 Pennsylvania Senate Election Winner",
-   "volume": 498,
+   "volume": 1448,
    "cands": [
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.655
+     "price": 0.685
     },
     {
      "name": "Other",
@@ -864,7 +864,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.265
+     "price": 0.295
     }
    ]
   },
@@ -876,7 +876,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.715
+     "price": 0.72
     },
     {
      "name": "Other",
@@ -893,7 +893,7 @@
   "SD": {
    "market": "2028-south-dakota-senate-republican-primary-winner",
    "title": "2028 South Dakota Senate Republican Primary Winner",
-   "volume": 536,
+   "volume": 728,
    "cands": [
     {
      "name": "Other",
@@ -903,54 +903,49 @@
     {
      "name": "John Thune",
      "party": "",
-     "price": 0.48
+     "price": 0.465
     },
     {
      "name": "Dusty Johnson",
      "party": "",
-     "price": 0.385
+     "price": 0.37
     },
     {
      "name": "Spencer Pratt",
      "party": "",
-     "price": 0.205
-    },
-    {
-     "name": "Kristi Noem",
-     "party": "",
-     "price": 0.19
+     "price": 0.275
     },
     {
      "name": "Marty Jackley",
      "party": "",
-     "price": 0.155
+     "price": 0.17
+    },
+    {
+     "name": "Kristi Noem",
+     "party": "",
+     "price": 0.15
     }
    ]
   },
   "UT": {
-   "market": "2028-utah-senate-democratic-primary-winner",
-   "title": "2028 Utah Senate Democratic Primary Winner",
-   "volume": 2053,
+   "market": "2028-utah-senate-election-winner",
+   "title": "2028 Utah Senate Election Winner",
+   "volume": 1840,
    "cands": [
+    {
+     "name": "Republican",
+     "party": "R",
+     "price": 0.71
+    },
     {
      "name": "Other",
      "party": "",
      "price": 0.5
     },
     {
-     "name": "Ben McAdams",
-     "party": "",
-     "price": 0.295
-    },
-    {
-     "name": "Jenny Wilson",
-     "party": "",
-     "price": 0.185
-    },
-    {
-     "name": "Josh Romney",
-     "party": "",
-     "price": 0.095
+     "name": "Democrat",
+     "party": "D",
+     "price": 0.26
     }
    ]
   },
@@ -972,7 +967,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.095
+     "price": 0.09
     }
    ]
   },
@@ -1006,7 +1001,7 @@
     {
      "name": "Ben Wikler",
      "party": "",
-     "price": 0.535
+     "price": 0.545
     },
     {
      "name": "Other",
@@ -1014,24 +1009,24 @@
      "price": 0.5
     },
     {
-     "name": "Francesca Hong",
-     "party": "",
-     "price": 0.135
-    },
-    {
      "name": "Rebecca Cooke",
      "party": "",
-     "price": 0.135
+     "price": 0.19
     },
     {
-     "name": "Mark Pocan",
+     "name": "Sara Rodriguez",
      "party": "",
-     "price": 0.104
+     "price": 0.177
     },
     {
-     "name": "Mandela Barnes",
+     "name": "Francesca Hong",
      "party": "",
-     "price": 0.0405
+     "price": 0.155
+    },
+    {
+     "name": "Gwen Moore",
+     "party": "",
+     "price": 0.1345
     }
    ]
   }
