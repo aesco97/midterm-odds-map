@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:13:16Z",
+ "updated": "2026-12-23T22:51:24Z",
  "seats": {
   "CO": {
    "incumbent": "Michael F. Bennet",
@@ -215,7 +215,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.67
+     "price": 0.675
     },
     {
      "name": "Other",
@@ -225,7 +225,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.3
+     "price": 0.31
     }
    ]
   },
@@ -237,7 +237,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.86
+     "price": 0.865
     },
     {
      "name": "Other",
@@ -254,7 +254,7 @@
   "AR": {
    "market": "2028-arkansas-senate-election-winner",
    "title": "2028 Arkansas Senate Election Winner",
-   "volume": 1788,
+   "volume": 2001,
    "cands": [
     {
      "name": "Republican",
@@ -276,7 +276,7 @@
   "AZ": {
    "market": "2028-arizona-senate-election-winner",
    "title": "2028 Arizona Senate Election Winner",
-   "volume": 366,
+   "volume": 477,
    "cands": [
     {
      "name": "Democrat",
@@ -303,7 +303,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.89
+     "price": 0.885
     },
     {
      "name": "Other",
@@ -313,7 +313,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.11
+     "price": 0.105
     }
    ]
   },
@@ -357,29 +357,44 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.116
+     "price": 0.1145
     }
    ]
   },
   "FL": {
-   "market": "2028-florida-senate-election-winner",
-   "title": "2028 Florida Senate Election Winner",
-   "volume": 5540,
+   "market": "2028-florida-senate-democratic-primary-winner",
+   "title": "2028 Florida Senate Democratic Primary Winner",
+   "volume": 1132,
    "cands": [
-    {
-     "name": "Republican",
-     "party": "R",
-     "price": 0.615
-    },
     {
      "name": "Other",
      "party": "",
      "price": 0.5
     },
     {
-     "name": "Democrat",
-     "party": "D",
-     "price": 0.38
+     "name": "Angie Nixon",
+     "party": "",
+     "price": 0.39
+    },
+    {
+     "name": "Kathy Castor",
+     "party": "",
+     "price": 0.24
+    },
+    {
+     "name": "Val Demings",
+     "party": "",
+     "price": 0.235
+    },
+    {
+     "name": "Jared Moskowitz",
+     "party": "",
+     "price": 0.235
+    },
+    {
+     "name": "Maxwell Frost",
+     "party": "",
+     "price": 0.23
     }
    ]
   },
@@ -399,24 +414,24 @@
      "price": 0.23
     },
     {
-     "name": "Austin Scott",
-     "party": "",
-     "price": 0.218
-    },
-    {
      "name": "Rich McCormick",
      "party": "",
-     "price": 0.19
-    },
-    {
-     "name": "Chris Carr",
-     "party": "",
-     "price": 0.16
+     "price": 0.2
     },
     {
      "name": "Andrew Clyde",
      "party": "",
      "price": 0.155
+    },
+    {
+     "name": "John Cowan",
+     "party": "",
+     "price": 0.135
+    },
+    {
+     "name": "Kelly Loeffler",
+     "party": "",
+     "price": 0.115
     }
    ]
   },
@@ -428,7 +443,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.855
+     "price": 0.85
     },
     {
      "name": "Other",
@@ -445,12 +460,12 @@
   "IA": {
    "market": "2028-iowa-senate-election-winner",
    "title": "2028 Iowa Senate Election Winner",
-   "volume": 2038,
+   "volume": 2054,
    "cands": [
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.575
+     "price": 0.595
     },
     {
      "name": "Other",
@@ -494,7 +509,7 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.87
+     "price": 0.875
     },
     {
      "name": "Other",
@@ -509,14 +524,14 @@
    ]
   },
   "IN": {
-   "market": "2028-indiana-senate-republican-primary-winner",
-   "title": "2028 Indiana Senate Republican Primary Winner",
-   "volume": 951,
+   "market": "2028-indiana-senate-election-winner",
+   "title": "2028 Indiana Senate Election Winner",
+   "volume": 1154,
    "cands": [
     {
-     "name": "Todd Young",
-     "party": "",
-     "price": 0.505
+     "name": "Republican",
+     "party": "R",
+     "price": 0.665
     },
     {
      "name": "Other",
@@ -524,24 +539,9 @@
      "price": 0.5
     },
     {
-     "name": "Carlin Yoder",
-     "party": "",
-     "price": 0.3145
-    },
-    {
-     "name": "Victoria Spartz",
-     "party": "",
-     "price": 0.09
-    },
-    {
-     "name": "Todd Rokita",
-     "party": "",
-     "price": 0.085
-    },
-    {
-     "name": "Erin Houchin",
-     "party": "",
-     "price": 0.038
+     "name": "Democrat",
+     "party": "D",
+     "price": 0.29
     }
    ]
   },
@@ -570,7 +570,7 @@
   "KY": {
    "market": "2028-kentucky-senate-republican-primary-winner",
    "title": "2028 Kentucky Senate Republican Primary Winner",
-   "volume": 1252,
+   "volume": 1324,
    "cands": [
     {
      "name": "Rand Paul",
@@ -585,7 +585,7 @@
     {
      "name": "Kelly Craft",
      "party": "",
-     "price": 0.0765
+     "price": 0.0775
     },
     {
      "name": "James Comer",
@@ -607,7 +607,7 @@
   "LA": {
    "market": "2028-louisiana-senate-election-winner",
    "title": "2028 Louisiana Senate Election Winner",
-   "volume": 2943,
+   "volume": 2953,
    "cands": [
     {
      "name": "Republican",
@@ -644,7 +644,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.14
+     "price": 0.135
     }
    ]
   },
@@ -656,7 +656,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.75
+     "price": 0.745
     },
     {
      "name": "Other",
@@ -683,7 +683,7 @@
     {
      "name": "Jeff Jackson",
      "party": "",
-     "price": 0.26
+     "price": 0.265
     },
     {
      "name": "Jamie Ager",
@@ -691,14 +691,14 @@
      "price": 0.12
     },
     {
-     "name": "Wiley Nickel",
-     "party": "",
-     "price": 0.11
-    },
-    {
      "name": "Raymond Smith Jr.",
      "party": "",
-     "price": 0.1
+     "price": 0.115
+    },
+    {
+     "name": "Wiley Nickel",
+     "party": "",
+     "price": 0.105
     },
     {
      "name": "Richard Ojeda",
@@ -725,29 +725,44 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.14
+     "price": 0.145
     }
    ]
   },
   "NH": {
-   "market": "2028-new-hampshire-senate-election-winner",
-   "title": "2028 New Hampshire Senate Election Winner",
-   "volume": 6111,
+   "market": "2028-new-hampshire-senate-republican-primary-winner",
+   "title": "2028 New Hampshire Senate Republican Primary Winner",
+   "volume": 2644,
    "cands": [
-    {
-     "name": "Democrat",
-     "party": "D",
-     "price": 0.825
-    },
     {
      "name": "Other",
      "party": "",
      "price": 0.5
     },
     {
-     "name": "Republican",
-     "party": "R",
-     "price": 0.15
+     "name": "Chris Sununu",
+     "party": "",
+     "price": 0.395
+    },
+    {
+     "name": "Kelly Ayotte",
+     "party": "",
+     "price": 0.3595
+    },
+    {
+     "name": "Chuck Morse",
+     "party": "",
+     "price": 0.135
+    },
+    {
+     "name": "Vikram Mansharamani",
+     "party": "",
+     "price": 0.13
+    },
+    {
+     "name": "John E. Sununu",
+     "party": "",
+     "price": 0.13
     }
    ]
   },
@@ -762,56 +777,46 @@
      "price": 0.5
     },
     {
-     "name": "Mark Amodei",
+     "name": "Mark Hutchison",
      "party": "",
-     "price": 0.38
-    },
-    {
-     "name": "Adam Laxalt",
-     "party": "",
-     "price": 0.365
+     "price": 0.405
     },
     {
      "name": "Ben Kieckhefer",
      "party": "",
-     "price": 0.3545
+     "price": 0.352
     },
     {
      "name": "Sam Brown",
      "party": "",
-     "price": 0.335
+     "price": 0.315
     },
     {
-     "name": "Mark Hutchison",
+     "name": "Stavros Anthony",
      "party": "",
-     "price": 0.335
+     "price": 0.305
+    },
+    {
+     "name": "Adam Laxalt",
+     "party": "",
+     "price": 0.295
     }
    ]
   },
   "NY": {
    "market": "2028-new-york-senate-democratic-primary-winner",
    "title": "2028 New York Senate Democratic Primary Winner",
-   "volume": 9914,
+   "volume": 16936,
    "cands": [
     {
      "name": "Alexandria Ocasio-Cortez",
      "party": "",
-     "price": 0.855
+     "price": 0.875
     },
     {
      "name": "Other",
      "party": "",
      "price": 0.5
-    },
-    {
-     "name": "Ritchie Torres",
-     "party": "",
-     "price": 0.057
-    },
-    {
-     "name": "Jumaane Williams",
-     "party": "",
-     "price": 0.0415
     },
     {
      "name": "Andrew Cuomo",
@@ -822,6 +827,16 @@
      "name": "Pat Ryan",
      "party": "",
      "price": 0.035
+    },
+    {
+     "name": "James Skoufis",
+     "party": "",
+     "price": 0.034
+    },
+    {
+     "name": "Mike Spano",
+     "party": "",
+     "price": 0.033
     }
    ]
   },
@@ -843,7 +858,7 @@
     {
      "name": "Jon Husted",
      "party": "",
-     "price": 0.145
+     "price": 0.185
     },
     {
      "name": "Frank LaRose",
@@ -865,12 +880,12 @@
   "OK": {
    "market": "2028-oklahoma-senate-election-winner",
    "title": "2028 Oklahoma Senate Election Winner",
-   "volume": 995,
+   "volume": 1091,
    "cands": [
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.825
+     "price": 0.845
     },
     {
      "name": "Other",
@@ -887,12 +902,12 @@
   "OR": {
    "market": "2028-oregon-senate-election-winner",
    "title": "2028 Oregon Senate Election Winner",
-   "volume": 7778,
+   "volume": 7874,
    "cands": [
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.835
+     "price": 0.845
     },
     {
      "name": "Other",
@@ -902,14 +917,14 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.125
+     "price": 0.12
     }
    ]
   },
   "PA": {
    "market": "2028-pennsylvania-senate-republican-primary-winner",
    "title": "2028 Pennsylvania Senate Republican Primary Winner",
-   "volume": 673,
+   "volume": 696,
    "cands": [
     {
      "name": "Other",
@@ -919,22 +934,22 @@
     {
      "name": "Brian Fitzpatrick",
      "party": "",
-     "price": 0.31
-    },
-    {
-     "name": "John Fetterman",
-     "party": "",
-     "price": 0.275
+     "price": 0.37
     },
     {
      "name": "Dan Meuser",
      "party": "",
-     "price": 0.27
+     "price": 0.29
     },
     {
      "name": "Donald Trump Jr.",
      "party": "",
-     "price": 0.21
+     "price": 0.235
+    },
+    {
+     "name": "John Fetterman",
+     "party": "",
+     "price": 0.205
     },
     {
      "name": "Scott Perry",
@@ -961,51 +976,36 @@
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.27
+     "price": 0.265
     }
    ]
   },
   "SD": {
-   "market": "2028-south-dakota-senate-republican-primary-winner",
-   "title": "2028 South Dakota Senate Republican Primary Winner",
-   "volume": 1471,
+   "market": "2028-south-dakota-senate-election-winner",
+   "title": "2028 South Dakota Senate Election Winner",
+   "volume": 8282,
    "cands": [
+    {
+     "name": "Republican",
+     "party": "R",
+     "price": 0.86
+    },
     {
      "name": "Other",
      "party": "",
      "price": 0.5
     },
     {
-     "name": "John Thune",
-     "party": "",
-     "price": 0.48
-    },
-    {
-     "name": "Kristi Noem",
-     "party": "",
-     "price": 0.22
-    },
-    {
-     "name": "Spencer Pratt",
-     "party": "",
-     "price": 0.165
-    },
-    {
-     "name": "Marty Jackley",
-     "party": "",
-     "price": 0.15
-    },
-    {
-     "name": "Jon Hansen",
-     "party": "",
-     "price": 0.1365
+     "name": "Democrat",
+     "party": "D",
+     "price": 0.14
     }
    ]
   },
   "UT": {
    "market": "2028-utah-senate-democratic-primary-winner",
    "title": "2028 Utah Senate Democratic Primary Winner",
-   "volume": 2149,
+   "volume": 2335,
    "cands": [
     {
      "name": "Other",
@@ -1020,7 +1020,7 @@
     {
      "name": "Zack Nelson",
      "party": "",
-     "price": 0.205
+     "price": 0.195
     },
     {
      "name": "Jenny Wilson",
@@ -1028,26 +1028,26 @@
      "price": 0.17
     },
     {
-     "name": "Erin Mendenhall",
-     "party": "",
-     "price": 0.145
-    },
-    {
      "name": "Caroline Gleich",
      "party": "",
-     "price": 0.09
+     "price": 0.12
+    },
+    {
+     "name": "Erin Mendenhall",
+     "party": "",
+     "price": 0.115
     }
    ]
   },
   "VT": {
    "market": "2028-vermont-senate-election-winner",
    "title": "2028 Vermont Senate Election Winner",
-   "volume": 15948,
+   "volume": 15990,
    "cands": [
     {
      "name": "Democrat",
      "party": "D",
-     "price": 0.855
+     "price": 0.875
     },
     {
      "name": "Other",
@@ -1057,7 +1057,7 @@
     {
      "name": "Republican",
      "party": "R",
-     "price": 0.1
+     "price": 0.095
     }
    ]
   },
@@ -1084,14 +1084,14 @@
    ]
   },
   "WI": {
-   "market": "2028-wisconsin-senate-election-winner",
-   "title": "2028 Wisconsin Senate Election Winner",
-   "volume": 2596,
+   "market": "2028-wisconsin-senate-democratic-primary-winner",
+   "title": "2028 Wisconsin Senate Democratic Primary Winner",
+   "volume": 3476,
    "cands": [
     {
-     "name": "Democrat",
-     "party": "D",
-     "price": 0.72
+     "name": "Ben Wikler",
+     "party": "",
+     "price": 0.555
     },
     {
      "name": "Other",
@@ -1099,9 +1099,24 @@
      "price": 0.5
     },
     {
-     "name": "Republican",
-     "party": "R",
-     "price": 0.26
+     "name": "Francesca Hong",
+     "party": "",
+     "price": 0.135
+    },
+    {
+     "name": "Rebecca Cooke",
+     "party": "",
+     "price": 0.095
+    },
+    {
+     "name": "Mark Pocan",
+     "party": "",
+     "price": 0.0875
+    },
+    {
+     "name": "Mitchell Berman",
+     "party": "",
+     "price": 0.0805
     }
    ]
   }
